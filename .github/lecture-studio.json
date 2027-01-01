@@ -1,9 +1,29 @@
 {
  "course 3d7ab528": {
   "site/calendar.ics": "08c9c271a24ee7525bf7486bfc783e34d8eb2b7b",
-  "site/index.html": "4bda090830200bb8271aea8755b1730675f6c7b4",
-  "site/lectures/00-introduction/index.html": "e76987c25f4a22f9f825346f5d5ff5db5f18d2b0",
+  "site/index.html": "04a830df093c3cf931220886813f0e850ea48412",
+  "site/lectures/00-introduction/index.html": "398fd06a0695058d8c8a40b2694a373b601d2254",
+  "site/lectures/00-introduction/readings/index.html": "9b197a909d33ed05194456b0f47827bc300f8023",
   "site/lectures/00-introduction/teaser.png": "c286c131566e0753238369a9b808556c6be5bacb",
+  "site/lectures/01-what-is-medical-image-computing/examples/README.html": "4fc68f025ef5fe2dd4a8bbe874c9988b7252a0be",
+  "site/lectures/01-what-is-medical-image-computing/examples/first_look_at_a_scan.py": "3f9f32b7336352ebde4293ce46a701486afe9bdf",
+  "site/lectures/01-what-is-medical-image-computing/examples/first_look_at_a_scan.py.html": "caf89898c8d55760fa173bd8be93d65f65df0051",
+  "site/lectures/01-what-is-medical-image-computing/examples/index.html": "180fd5bf0dbe8354df0875b4f6a0df48e941ecc1",
+  "site/lectures/01-what-is-medical-image-computing/examples/notebooks/first_look_at_a_scan.ipynb": "d7903699bf23a74e657e8f3b598cf06774ba34fe",
+  "site/lectures/01-what-is-medical-image-computing/examples/notebooks/first_look_at_a_scan_drive.ipynb": "f8a673f70b722b1429dc199204e12bd2e338a7ea",
+  "site/lectures/01-what-is-medical-image-computing/examples/notebooks/index.html": "892edd1cfb2a11a40f608df14cf8864efe2dec56",
+  "site/lectures/01-what-is-medical-image-computing/examples/requirements.txt": "512683db17e134d8de3c0c1746a3ef6eccddb5bd",
+  "site/lectures/01-what-is-medical-image-computing/examples/requirements.txt.html": "62cdc196b178a04990921a568fca9fe92ccd15c3",
+  "site/lectures/01-what-is-medical-image-computing/examples/results/figures/first_look_at_a_scan_slice.png": "a31a1351d82dcfff2d849efd08b5405fb70748f0",
+  "site/lectures/01-what-is-medical-image-computing/examples/results/figures/index.html": "a075a91ceed702056a28ec0e571a8562799e12fc",
+  "site/lectures/01-what-is-medical-image-computing/examples/results/first_look_at_a_scan.json": "bb00876cba4beee305d3ec7a8d5efa6bc8339e10",
+  "site/lectures/01-what-is-medical-image-computing/examples/results/first_look_at_a_scan.json.html": "c97c8136a0363296873c8ec965d1acec844b990f",
+  "site/lectures/01-what-is-medical-image-computing/examples/results/index.html": "07cca99c99ffff7ff32b6e9d8d72775e5b84cb5b",
+  "site/lectures/01-what-is-medical-image-computing/examples/runs/first_look_at_a_scan.json": "d2aaa6bbdd68fb170dbf5d4cdd2b24be8af188e7",
+  "site/lectures/01-what-is-medical-image-computing/examples/runs/first_look_at_a_scan.json.html": "5946cf197461700c266d9936444b60dae1ab8668",
+  "site/lectures/01-what-is-medical-image-computing/examples/runs/index.html": "66903eab6954bae6d75bd77b614eb3e80fb3ac1c",
+  "site/lectures/01-what-is-medical-image-computing/index.html": "71f8bd5eb1b2823a40270c682f7e934789a026ad",
+  "site/lectures/01-what-is-medical-image-computing/teaser.png": "90227a18eb058e0bcc2cc464de5afcab9c01c836",
   "site/team/marc-niethammer.jpg": "65d859bce5f6b93d67425cc63bc890b5709a1883"
  }
 }

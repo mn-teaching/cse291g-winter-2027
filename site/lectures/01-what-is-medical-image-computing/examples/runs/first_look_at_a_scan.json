@@ -1,0 +1,68 @@
+{
+ "program": "share/examples/first_look_at_a_scan.py",
+ "sha256": "59ac21338e147194",
+ "arguments": [],
+ "finished": "2026-12-29 15:21",
+ "seconds": 0.5,
+ "python": "3.12.7",
+ "computer": "Darwin arm64",
+ "packages": {
+  "matplotlib": "3.11.2",
+  "nibabel": "5.5.0",
+  "numpy": "2.5.5"
+ },
+ "constants": {
+  "HERE": "examples",
+  "DATA": "data",
+  "FIGURES": "figures"
+ },
+ "shapes": {
+  "scan": [
+   238,
+   180,
+   58
+  ],
+  "hu": [
+   238,
+   180,
+   58
+  ],
+  "file": [
+   238,
+   180,
+   58
+  ],
+  "liver": [
+   238,
+   180,
+   58
+  ]
+ },
+ "helpers": {},
+ "files": [
+  {
+   "file": "share/examples/data/belly_ct.nii.gz",
+   "how": "read",
+   "sha256": "3a1a145022dc7e77",
+   "bytes": 3277716
+  },
+  {
+   "file": "share/examples/data/belly_liver.nii.gz",
+   "how": "read",
+   "sha256": "c55f805931d2c0a1",
+   "bytes": 39153
+  },
+  {
+   "file": "share/examples/results/figures/first_look_at_a_scan_slice.png",
+   "how": "written",
+   "sha256": "c3f2dc4d86612809",
+   "bytes": 195049
+  },
+  {
+   "file": "share/examples/results/first_look_at_a_scan.json",
+   "how": "written",
+   "sha256": "a7e2cbe49f2df75b",
+   "bytes": 145
+  }
+ ]
+}
